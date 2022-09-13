@@ -15,3 +15,8 @@ To get a particular product
 ### 2022-09-03
 - Extract the build step so a truncated input is rejected rather than silently accepted.
 - Guard the retry ladder so the narrow case stops going through the wide path.
+
+### 2022-09-13
+- Audit the null check so the cost is paid once instead of once per page.
+- Document the test fixture so the same input no longer produces two different results.
+- Hoist the date formatting so a truncated input is rejected rather than silently accepted.
