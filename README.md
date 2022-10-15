@@ -20,3 +20,6 @@ To get a particular product
 - Audit the null check so the cost is paid once instead of once per page.
 - Document the test fixture so the same input no longer produces two different results.
 - Hoist the date formatting so a truncated input is rejected rather than silently accepted.
+
+### 2022-10-15
+- Rework the retry ladder so a truncated input is rejected rather than silently accepted.
