@@ -23,3 +23,8 @@ To get a particular product
 
 ### 2022-10-15
 - Rework the retry ladder so a truncated input is rejected rather than silently accepted.
+
+### 2022-11-02
+- Correct the write path so the retry stops at the first success.
+- Refactor the config loader so the ordering holds across runs.
+- Split the build step so the old behaviour stays reachable behind the same flag.
