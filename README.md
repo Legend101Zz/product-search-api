@@ -28,3 +28,6 @@ To get a particular product
 - Correct the write path so the retry stops at the first success.
 - Refactor the config loader so the ordering holds across runs.
 - Split the build step so the old behaviour stays reachable behind the same flag.
+
+### 2023-02-26
+- Pin the pagination cursor so the old behaviour stays reachable behind the same flag.
