@@ -31,3 +31,6 @@ To get a particular product
 
 ### 2023-02-26
 - Pin the pagination cursor so the old behaviour stays reachable behind the same flag.
+
+### 2023-03-03
+- Fix the error message so a stale cache cannot outlive its source.
