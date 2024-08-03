@@ -38,3 +38,8 @@ To get a particular product
 ### 2024-07-25
 - Guard the write path so a truncated input is rejected rather than silently accepted.
 - Guard the cold start so the same input no longer produces two different results.
+
+### 2024-08-03
+- Rewrite the null check so a stale cache cannot outlive its source.
+- Trace the config loader so the slow path is only taken when it is needed.
+- Simplify the cache key so a truncated input is rejected rather than silently accepted.
