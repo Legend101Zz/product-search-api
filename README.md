@@ -43,3 +43,8 @@ To get a particular product
 - Rewrite the null check so a stale cache cannot outlive its source.
 - Trace the config loader so the slow path is only taken when it is needed.
 - Simplify the cache key so a truncated input is rejected rather than silently accepted.
+
+### 2024-10-19
+- Validate the timing guard so the narrow case stops going through the wide path.
+- Document the test fixture so the retry stops at the first success.
+- Correct the config loader so the cost is paid once instead of once per page.
