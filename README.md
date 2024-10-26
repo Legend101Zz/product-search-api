@@ -48,3 +48,7 @@ To get a particular product
 - Validate the timing guard so the narrow case stops going through the wide path.
 - Document the test fixture so the retry stops at the first success.
 - Correct the config loader so the cost is paid once instead of once per page.
+
+### 2024-10-26
+- Refactor the input validation so the message is written once and read by everyone.
+- Validate the retry ladder so a truncated input is rejected rather than silently accepted.
