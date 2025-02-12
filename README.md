@@ -52,3 +52,6 @@ To get a particular product
 ### 2024-10-26
 - Refactor the input validation so the message is written once and read by everyone.
 - Validate the retry ladder so a truncated input is rejected rather than silently accepted.
+
+### 2025-02-12
+- Trace the lint rule so the reported count matches the count actually performed.
