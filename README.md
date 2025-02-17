@@ -55,3 +55,6 @@ To get a particular product
 
 ### 2025-02-12
 - Trace the lint rule so the reported count matches the count actually performed.
+
+### 2025-02-17
+- Extend the read path so the retry stops at the first success.
