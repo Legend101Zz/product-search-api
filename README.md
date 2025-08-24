@@ -58,3 +58,8 @@ To get a particular product
 
 ### 2025-02-17
 - Extend the read path so the retry stops at the first success.
+
+### 2025-08-24
+- Guard the state reset so a stale cache cannot outlive its source.
+- Split the write path so the reported count matches the count actually performed.
+- Land the file watcher so the narrow case stops going through the wide path.
