@@ -63,3 +63,7 @@ To get a particular product
 - Guard the state reset so a stale cache cannot outlive its source.
 - Split the write path so the reported count matches the count actually performed.
 - Land the file watcher so the narrow case stops going through the wide path.
+
+### 2025-09-07
+- Guard the input validation so the two paths can no longer disagree.
+- Unify the timing guard so a stale cache cannot outlive its source.
